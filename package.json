@@ -1,0 +1,12 @@
+{
+  "name": "mycourt-proxy",
+  "version": "1.0.0",
+  "description": "CORS proxy for MyCourtSmart — forwards requests to mahakim.ma",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
